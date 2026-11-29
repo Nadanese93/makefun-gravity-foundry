@@ -39,8 +39,8 @@ function countFiles(dir) {
   return { files, bytes };
 }
 
-rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+for (const name of readdirSync(out)) rmSync(join(out, name), { recursive: true, force: true });
 cpSync(join(root, 'game'), join(out, 'game'), { recursive: true });
 cpSync(join(root, 'screenshots'), join(out, 'screenshots'), { recursive: true });
 const dossier = buildDossier(out, {
