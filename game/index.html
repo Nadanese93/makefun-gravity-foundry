@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Foundry — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <header id="topbar">
+    <div id="brand">GRAVITY FOUNDRY</div>
+    <nav id="level-tabs" aria-label="Challenges"></nav>
+    <div id="hud">
+      <span id="hud-score">Score 0</span>
+      <span id="hud-budget">Spent 0 / 300c</span>
+      <span id="hud-parts">0 parts</span>
+      <span id="hud-mode">❚❚ BUILD</span>
+    </div>
+    <div id="actions">
+      <button id="btn-test" type="button">⚖ Test Load</button>
+      <button id="btn-run" type="button">▶ Run</button>
+      <button id="btn-reset" type="button">Reset</button>
+      <button id="btn-sound" type="button">Sound: on</button>
+    </div>
+  </header>
+
+  <aside id="toolbar" aria-label="Build and spawn toolbar"></aside>
+
+  <section id="challenge">
+    <h2 id="challenge-title">Challenge</h2>
+    <p id="goal-text"></p>
+    <div id="goal-bar"><div id="goal-progress"></div></div>
+    <p id="goal-status"></p>
+  </section>
+
+  <footer id="helpbar">
+    <span>Click a part, then click or drag on the canvas to place it.</span>
+    <span>Space: run / pause &nbsp;·&nbsp; R: reset &nbsp;·&nbsp; 1–0: pick a part &nbsp;·&nbsp; Esc: cancel drag</span>
+  </footer>
+
+  <div id="toast" role="status"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
